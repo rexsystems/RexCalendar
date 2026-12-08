@@ -208,7 +208,8 @@ public final class ClaimDatabase {
 
     private void startSqlite() throws Exception {
         File file = new File(plugin.getDataFolder(), "calendar.db");
-        register("org.sqlite.JDBC", "me.rexsystems.rexCalendar.libs.sqlite.JDBC");
+        // sqlite-jdbc is not shaded: relocating it breaks its JNI bindings, and every Paper/Folia server ships it.
+        register("org.sqlite.JDBC", "org.sqlite.JDBC");
         Driver driver = registered.get(registered.size() - 1);
         sqlite = driver.connect("jdbc:sqlite:" + file.getAbsolutePath(), new Properties());
         if (sqlite == null) {
