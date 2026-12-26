@@ -1,0 +1,26 @@
+{
+  "name": "RexCalendar",
+  "repo": "rexsystems/RexCalendar",
+  "description": "An advent calendar chest for Paper, Purpur, and Folia",
+  "category": "gameplay",
+  "keywords": [
+    "advent",
+    "calendar",
+    "rewards",
+    "christmas"
+  ],
+  "tags": [
+    "SUPPORTS_FOLIA"
+  ],
+  "files": [
+    {
+      "glob": "target/*.jar",
+      "platforms": [
+        "PAPER"
+      ]
+    }
+  ],
+  "min_versions": {
+    "PAPER": "1.21"
+  }
+}
